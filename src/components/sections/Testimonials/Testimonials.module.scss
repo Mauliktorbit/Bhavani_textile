@@ -1,0 +1,59 @@
+.swiper {
+  padding-bottom: 3rem !important;
+}
+
+.card {
+  height: 100%;
+  min-height: 300px;
+  padding: 1.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lift);
+}
+
+.quote {
+  color: var(--color-secondary);
+  margin-bottom: 0.85rem;
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+  color: var(--color-secondary);
+  margin-bottom: 0.9rem;
+}
+
+.card > p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  flex: 1;
+  color: var(--color-text-muted);
+}
+
+.author {
+  margin-top: 1.4rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.author strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  color: var(--color-primary);
+  margin-bottom: 0.2rem;
+}
+
+.author span {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}

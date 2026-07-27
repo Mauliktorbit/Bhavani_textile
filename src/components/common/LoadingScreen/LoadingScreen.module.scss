@@ -1,0 +1,56 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 1.25rem;
+  background: linear-gradient(160deg, #fff 0%, #faf6f0 55%, #fff 100%);
+}
+
+.mark {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  display: grid;
+  place-items: center;
+}
+
+.mark img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid transparent;
+  border-top-color: var(--color-secondary);
+  border-right-color: var(--color-border);
+}
+
+.brand {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.bar {
+  width: 140px;
+  height: 2px;
+  background: var(--color-border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  transform-origin: left;
+  background: var(--color-gold-gradient);
+}

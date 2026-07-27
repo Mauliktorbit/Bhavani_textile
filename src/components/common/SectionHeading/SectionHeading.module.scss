@@ -1,0 +1,39 @@
+.heading {
+  margin-bottom: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+.center {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.center :global(.section-title),
+.center :global(.section-subtitle) {
+  max-width: 28ch;
+}
+
+.center :global(.section-subtitle) {
+  max-width: 52ch;
+}
+
+.left {
+  text-align: left;
+}
+
+.divider {
+  margin-bottom: 18px;
+}
+
+.light :global(.section-title) {
+  color: var(--color-white);
+}
+
+.light :global(.section-subtitle) {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.light :global(.section-label) {
+  color: var(--color-secondary-light);
+}
